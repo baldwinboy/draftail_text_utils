@@ -12,13 +12,16 @@ DRAFTAIL_TEXT_UTILS = {
         "PRESETS": [8, 9, 10, 11, 12, 14, 16, 18, 24, 30, 36, 48, 60, 72, 96],
     },
     # ---- Colour palette ----
-    # Option A: point to any module that exposes colour data
     "COLORS": {
+        # Option A: point to any module that exposes colour data
         "MODULE": None,  # e.g. "apps.core.models"
+        # Option B: point to a callable that returns a colour palette list
         "CALLABLE": None,  # e.g. "myapp.utils.get_colors"
     },
-    # Option B: provide an explicit palette list (ignored if MODULE/CALLABLE is set)
-    "COLOR_PALETTE": None,  # falls back to the built-in 13-colour palette
+    # Option C: provide an explicit palette list (ignored if MODULE/CALLABLE is set)
+    "COLOR_PALETTE": [{"key": "primary", "label": "Primary", "value": "#FFFFFF"}, ...],
+    # Option D: fall back to the built-in 13-colour palette
+    # "COLOR_PALETTE": None,
     # ---- Font families ----
     "FONT_FAMILIES": None,  # list of {"label": str, "value": str}
     "FONT_URLS": None,  # list of str
