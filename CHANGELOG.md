@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.5](https://github.com/baldwinboy/draftail_text_utils/compare/v3.0.4...v3.0.5) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* release 3.0.5 ([08d596c](https://github.com/baldwinboy/draftail_text_utils/commit/08d596c4316baed7a0866dd007b5280b254d8349))
+
 ## [3.0.4](https://github.com/baldwinboy/draftail_text_utils/compare/v3.0.3...v3.0.4) (2026-10-24)
 
 
